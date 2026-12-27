@@ -81,7 +81,7 @@ function renderSummary() {
     const percent = total ? Math.round((owned / total) * 100) : 0;
     totalCount.textContent = total;
     collectedCount.textContent = owned;
-    remainingCount.textContent = total - owned;
+    remainingCount.textContent = (total - owned) + " remaining";
     percentText.textContent = `${percent}%`;
     if (progressRing) {
         progressRing.style.background = `conic-gradient(var(--orange) ${percent * 3.6}deg, #34281d 0deg)`;

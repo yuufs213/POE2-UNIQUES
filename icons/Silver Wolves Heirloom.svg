@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+<title>Silver Wolves Heirloom — one-handed sword placeholder</title>
+<g transform="rotate(38 48 48)" stroke-linejoin="round">
+<path fill="#9faebd" stroke="#dfebf5" d="M48 2 55 19 53 65H43L41 19Z"/>
+<path fill="#495563" d="M48 7 53 20 51 64H48Z"/>
+<path fill="#794433" stroke="#cf9e59" stroke-width="2" d="M45 68H51V88H45Z"/>
+<path fill="#cc9b50" stroke="#f2d090" d="M28 60 43 64 48 60 53 64 68 60 64 68 52 69 48 73 44 69 32 68Z"/>
+<circle fill="#9ecada" stroke="#e5b675" stroke-width="2" cx="48" cy="66" r="3"/>
+<path fill="#dab06e" d="M48 84 54 89 48 95 42 89Z"/>
+</g></svg>

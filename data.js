@@ -1209,11 +1209,11 @@ window.POE2_UNIQUES = [
 },
 {
  "id": "aerisvane-s-wings",
- "name": "Aerisvane's Wings",
+ "name": "Pledge of Absolution",
  "category": "Gloves",
  "baseType": "Burnished Gauntlets",
- "requiredLevel": "52",
- "image": "icons/Aerisvane's Wings.webp"
+ "requiredLevel": "54",
+ "image": "icons/Pledge of Absolution.webp"
 },
 {
  "id": "atziri-s-acuity",
@@ -1937,11 +1937,11 @@ window.POE2_UNIQUES = [
 },
 {
  "id": "kingsguard",
- "name": "Kingsguard",
+ "name": "The Biting Gale",
  "category": "Body Armour",
  "baseType": "Full Plate",
  "requiredLevel": "33",
- "image": "icons/Kingsguard.webp"
+ "image": "icons/The Biting Gale.webp"
 },
 {
  "id": "lightning-coil",
@@ -2161,11 +2161,11 @@ window.POE2_UNIQUES = [
 },
 {
  "id": "the-dancing-mirage",
- "name": "The Dancing Mirage",
+ "name": "Vow of Naoma",
  "category": "Body Armour",
  "baseType": "Wayfarer Jacket",
  "requiredLevel": "28",
- "image": "icons/The Dancing Mirage.webp"
+ "image": "icons/Vow of Naoma.webp"
 },
 {
  "id": "the-mutable-star",
@@ -2457,7 +2457,7 @@ window.POE2_UNIQUES = [
 },
 {
  "id": "horns-of-bynden",
- "name": "Horns of Bynden",
+ "name": "Horns of Brynden",
  "category": "Helmets",
  "baseType": "Rusted Greathelm",
  "requiredLevel": "1",
@@ -3470,6 +3470,589 @@ window.POE2_UNIQUES = [
  "baseType": "Ashbark Talisman",
  "requiredLevel": "72",
  "image": "icons/Fury of the King.webp"
+},
+{
+ "id": "winter-s-bite",
+ "name": "Winter's Bite",
+ "category": "Daggers",
+ "baseType": "Glass Shank",
+ "requiredLevel": "1",
+ "image": "icons/Winter's Bite.webp"
+},
+{
+ "id": "seske-s-spoon",
+ "name": "Seske's Spoon",
+ "category": "Daggers",
+ "baseType": "Crone Knife",
+ "requiredLevel": "5",
+ "image": "icons/Seske's Spoon.webp"
+},
+{
+ "id": "viper-s-pledge",
+ "name": "Viper's Pledge",
+ "category": "Daggers",
+ "baseType": "Bloodletting Dagger",
+ "requiredLevel": "39",
+ "image": "icons/Viper's Pledge.webp"
+},
+{
+ "id": "belmund-s-bane",
+ "name": "Belmund's Bane",
+ "category": "Daggers",
+ "baseType": "Winged Dagger",
+ "requiredLevel": "61",
+ "image": "icons/Belmund's Bane.webp"
+},
+{
+ "id": "grasp-of-undeath",
+ "name": "Grasp of Undeath",
+ "category": "Wands",
+ "baseType": "Galvanic Wand",
+ "requiredLevel": "25",
+ "image": "icons/Grasp of Undeath.webp"
+},
+{
+ "id": "ashcaller",
+ "name": "Ashcaller",
+ "category": "Wands",
+ "baseType": "Searing Wand",
+ "requiredLevel": "45",
+ "image": "icons/Ashcaller.webp"
+},
+{
+ "id": "shattered-moon",
+ "name": "Shattered Moon",
+ "category": "Wands",
+ "baseType": "Frigid Wand",
+ "requiredLevel": "45",
+ "image": "icons/Shattered Moon.webp"
+},
+{
+ "id": "redbeak",
+ "name": "Redbeak",
+ "category": "One Hand Swords",
+ "baseType": "Shortsword",
+ "requiredLevel": "1",
+ "image": "icons/Redbeak.webp"
+},
+{
+ "id": "bluetongue",
+ "name": "Bluetongue",
+ "category": "One Hand Swords",
+ "baseType": "Shortsword",
+ "requiredLevel": "1",
+ "image": "icons/Bluetongue.webp"
+},
+{
+ "id": "greentusk",
+ "name": "Greentusk",
+ "category": "One Hand Swords",
+ "baseType": "Sanctuary Sword",
+ "requiredLevel": "10",
+ "image": "icons/Greentusk.webp"
+},
+{
+ "id": "elysium",
+ "name": "Elysium",
+ "category": "One Hand Swords",
+ "baseType": "Sickle Sword",
+ "requiredLevel": "27",
+ "image": "icons/Elysium.webp"
+},
+{
+ "id": "benevolence",
+ "name": "Benevolence",
+ "category": "One Hand Swords",
+ "baseType": "Commander Sword",
+ "requiredLevel": "54",
+ "image": "icons/Benevolence.webp"
+},
+{
+ "id": "goldshaper",
+ "name": "Goldshaper",
+ "category": "Maces",
+ "baseType": "Construct Hammer",
+ "requiredLevel": "36",
+ "image": "icons/Goldshaper.webp"
+},
+{
+ "id": "the-flame-of-hope",
+ "name": "The Flame of Hope",
+ "category": "Bows",
+ "baseType": "Tribal Bow",
+ "requiredLevel": "50",
+ "image": "icons/The Flame of Hope.webp"
+},
+{
+ "id": "windripper",
+ "name": "Windripper",
+ "category": "Bows",
+ "baseType": "Greatbow",
+ "requiredLevel": "58",
+ "image": "icons/Windripper.webp"
+},
+{
+ "id": "ervig-s-cane",
+ "name": "Ervig's Cane",
+ "category": "Staves",
+ "baseType": "Druidic Staff",
+ "requiredLevel": "11",
+ "image": "icons/Ervig's Cane.webp"
+},
+{
+ "id": "screamcatcher",
+ "name": "Screamcatcher",
+ "category": "Staves",
+ "baseType": "Roaring Staff",
+ "requiredLevel": "49",
+ "image": "icons/Screamcatcher.webp"
+},
+{
+ "id": "the-watcher-in-the-dark",
+ "name": "The Watcher in the Dark",
+ "category": "Staves",
+ "baseType": "Rotwood Oar",
+ "requiredLevel": "65",
+ "image": "icons/The Watcher in the Dark.webp"
+},
+{
+ "id": "shiversting",
+ "name": "Shiversting",
+ "category": "Two Hand Swords",
+ "baseType": "Bastard Sword",
+ "requiredLevel": "5",
+ "image": "icons/Shiversting.webp"
+},
+{
+ "id": "agnar",
+ "name": "Agnar",
+ "category": "Two Hand Swords",
+ "baseType": "Vampiric Longsword",
+ "requiredLevel": "9",
+ "image": "icons/Agnar.webp"
+},
+{
+ "id": "hiltless",
+ "name": "Hiltless",
+ "category": "Two Hand Swords",
+ "baseType": "Arced Blade",
+ "requiredLevel": "27",
+ "image": "icons/Hiltless.webp"
+},
+{
+ "id": "edge-of-confluence",
+ "name": "Edge of Confluence",
+ "category": "Two Hand Swords",
+ "baseType": "Arced Blade",
+ "requiredLevel": "27",
+ "image": "icons/Edge of Confluence.webp"
+},
+{
+ "id": "oro-s-sacrifice",
+ "name": "Oro's Sacrifice",
+ "category": "Two Hand Swords",
+ "baseType": "Twilight Longsword",
+ "requiredLevel": "54",
+ "image": "icons/Oro's Sacrifice.webp"
+},
+{
+ "id": "makoto",
+ "name": "Makoto",
+ "category": "Two Hand Swords",
+ "baseType": "Cursed Blade",
+ "requiredLevel": "65",
+ "image": "icons/Makoto.webp"
+},
+{
+ "id": "sable-edge",
+ "name": "Sable Edge",
+ "category": "Two Hand Swords",
+ "baseType": "Covetous Blade",
+ "requiredLevel": "65",
+ "image": "icons/Sable Edge.webp"
+},
+{
+ "id": "echo-of-kalandra",
+ "name": "Echo of Kalandra",
+ "category": "Two Hand Swords",
+ "baseType": "Primordial Blade",
+ "requiredLevel": "90",
+ "image": "icons/Echo of Kalandra.webp"
+},
+{
+ "id": "hand-of-weeping-black",
+ "name": "Hand of Weeping Black",
+ "category": "Sceptres",
+ "baseType": "Rattling Sceptre",
+ "requiredLevel": "26",
+ "image": "icons/Hand of Weeping Black.webp"
+},
+{
+ "id": "death-s-hand",
+ "name": "Death's Hand",
+ "category": "Sceptres",
+ "baseType": "Clasped Sceptre",
+ "requiredLevel": "36",
+ "image": "icons/Death's Hand.webp"
+},
+{
+ "id": "the-sands-of-time",
+ "name": "The Sands of Time",
+ "category": "Sceptres",
+ "baseType": "Chronal Sceptre",
+ "requiredLevel": "58",
+ "image": "icons/The Sands of Time.webp"
+},
+{
+ "id": "ako-s-answer",
+ "name": "Ako's Answer",
+ "category": "Quarterstaves",
+ "baseType": "Barrier Quarterstaff",
+ "requiredLevel": "37",
+ "image": "icons/Ako's Answer.webp"
+},
+{
+ "id": "riptide",
+ "name": "Riptide",
+ "category": "Spears",
+ "baseType": "Seaglass Spear",
+ "requiredLevel": "65",
+ "image": "icons/Riptide.webp"
+},
+{
+ "id": "gatecrasher",
+ "name": "Gatecrasher",
+ "category": "Crossbows",
+ "baseType": "Sturdy Crossbow",
+ "requiredLevel": "10",
+ "image": "icons/Gatecrasher.webp"
+},
+{
+ "id": "ancestral-arbalest",
+ "name": "Ancestral Arbalest",
+ "category": "Crossbows",
+ "baseType": "Piercing Crossbow",
+ "requiredLevel": "50",
+ "image": "icons/Ancestral Arbalest.webp"
+},
+{
+ "id": "penance",
+ "name": "Penance",
+ "category": "Crossbows",
+ "baseType": "Conscripted Instrument",
+ "requiredLevel": "65",
+ "image": "icons/Penance.webp"
+},
+{
+ "id": "zalatl-s-ire",
+ "name": "Zalatl's Ire",
+ "category": "Talismans",
+ "baseType": "Condemned Talisman",
+ "requiredLevel": "61",
+ "image": "icons/Zalatl's Ire.webp"
+},
+{
+ "id": "dreamer-s-benediction",
+ "name": "Dreamer's Benediction",
+ "category": "Gloves",
+ "baseType": "Spiral Wraps",
+ "requiredLevel": "55",
+ "image": "icons/Dreamer's Benediction.webp"
+},
+{
+ "id": "caged-mammoth",
+ "name": "Caged Mammoth",
+ "category": "Gloves",
+ "baseType": "Titan Mitts",
+ "requiredLevel": "54",
+ "image": "icons/Caged Mammoth.png"
+},
+{
+ "id": "the-celestial-brace",
+ "name": "The Celestial Brace",
+ "category": "Gloves",
+ "baseType": "Destroyer Mitts",
+ "requiredLevel": "61",
+ "image": "icons/The Celestial Brace.webp"
+},
+{
+ "id": "seven-league-step",
+ "name": "Seven-League Step",
+ "category": "Boots",
+ "baseType": "Featherweight Boots",
+ "requiredLevel": "1",
+ "image": "icons/Seven-League Step.webp"
+},
+{
+ "id": "nightwalker",
+ "name": "Nightwalker",
+ "category": "Boots",
+ "baseType": "Frayed Shoes",
+ "requiredLevel": "5",
+ "image": "icons/Nightwalker.webp"
+},
+{
+ "id": "thunderstep",
+ "name": "Thunderstep",
+ "category": "Boots",
+ "baseType": "Studded Boots",
+ "requiredLevel": "28",
+ "image": "icons/Thunderstep.webp"
+},
+{
+ "id": "torchoak-step",
+ "name": "Torchoak Step",
+ "category": "Boots",
+ "baseType": "Reefsteel Greaves",
+ "requiredLevel": "45",
+ "image": "icons/Torchoak Step.webp"
+},
+{
+ "id": "kaom-s-roots",
+ "name": "Kaom's Roots",
+ "category": "Boots",
+ "baseType": "Monument Greaves",
+ "requiredLevel": "54",
+ "image": "icons/Kaom's Roots.webp"
+},
+{
+ "id": "duskblight",
+ "name": "Duskblight",
+ "category": "Boots",
+ "baseType": "Bold Sabatons",
+ "requiredLevel": "61",
+ "image": "icons/Duskblight.webp"
+},
+{
+ "id": "the-wanderer",
+ "name": "The Wanderer",
+ "category": "Body Armour",
+ "baseType": "Leather Vest",
+ "requiredLevel": "1",
+ "image": "icons/The Wanderer.webp"
+},
+{
+ "id": "the-leviathan",
+ "name": "The Leviathan",
+ "category": "Body Armour",
+ "baseType": "Chieftain Cuirass",
+ "requiredLevel": "50",
+ "image": "icons/The Leviathan.webp"
+},
+{
+ "id": "sorrowshroud",
+ "name": "Sorrowshroud",
+ "category": "Body Armour",
+ "baseType": "Ascetic Garb",
+ "requiredLevel": "51",
+ "image": "icons/Sorrowshroud.webp"
+},
+{
+ "id": "the-fallen-formation",
+ "name": "The Fallen Formation",
+ "category": "Body Armour",
+ "baseType": "Lamellar Mail",
+ "requiredLevel": "54",
+ "image": "icons/The Fallen Formation.webp"
+},
+{
+ "id": "daresso-s-defiance",
+ "name": "Daresso's Defiance",
+ "category": "Body Armour",
+ "baseType": "Gladiator Armour",
+ "requiredLevel": "58",
+ "image": "icons/Daresso's Defiance.webp"
+},
+{
+ "id": "the-honoured-dead",
+ "name": "The Honoured Dead",
+ "category": "Helmets",
+ "baseType": "Closed Helm",
+ "requiredLevel": "45",
+ "image": "icons/The Honoured Dead.webp"
+},
+{
+ "id": "fidelio",
+ "name": "Fidelio",
+ "category": "Helmets",
+ "baseType": "Shaded Mask",
+ "requiredLevel": "54",
+ "image": "icons/Fidelio.webp"
+},
+{
+ "id": "the-hallowed-monarch",
+ "name": "The Hallowed Monarch",
+ "category": "Helmets",
+ "baseType": "Lavish Crown",
+ "requiredLevel": "54",
+ "image": "icons/The Hallowed Monarch.webp"
+},
+{
+ "id": "abyssus",
+ "name": "Abyssus",
+ "category": "Helmets",
+ "baseType": "Goliath Greathelm",
+ "requiredLevel": "58",
+ "image": "icons/Abyssus.webp"
+},
+{
+ "id": "cradle-of-blood",
+ "name": "Cradle of Blood",
+ "category": "Flasks",
+ "baseType": "Anemic Flask",
+ "requiredLevel": "60",
+ "image": "icons/Cradle of Blood.webp"
+},
+{
+ "id": "vile-communion",
+ "name": "Vile Communion",
+ "category": "Amulets",
+ "baseType": "Lapis Amulet",
+ "requiredLevel": "53",
+ "image": "icons/Vile Communion.webp"
+},
+{
+ "id": "nighthowl",
+ "name": "Nighthowl",
+ "category": "Amulets",
+ "baseType": "Lunar Amulet",
+ "requiredLevel": "42",
+ "image": "icons/Nighthowl.webp"
+},
+{
+ "id": "dreadroar",
+ "name": "Dreadroar",
+ "category": "Amulets",
+ "baseType": "Bloodstone Amulet",
+ "requiredLevel": "42",
+ "image": "icons/Dreadroar.webp"
+},
+{
+ "id": "fellflight",
+ "name": "Fellflight",
+ "category": "Amulets",
+ "baseType": "Stellar Amulet",
+ "requiredLevel": "42",
+ "image": "icons/Fellflight.webp"
+},
+{
+ "id": "hinekora-s-will",
+ "name": "Hinekora's Will",
+ "category": "Amulets",
+ "baseType": "Stellar Amulet",
+ "requiredLevel": "44",
+ "image": "icons/Hinekora's Will.webp"
+},
+{
+ "id": "bonemeld",
+ "name": "Bonemeld",
+ "category": "Amulets",
+ "baseType": "Gold Amulet",
+ "requiredLevel": "45",
+ "image": "icons/Bonemeld.webp"
+},
+{
+ "id": "reins-of-the-lord",
+ "name": "Reins of the Lord",
+ "category": "Amulets",
+ "baseType": "Scarlet Pendant",
+ "requiredLevel": "60",
+ "image": "icons/Reins of the Lord.webp"
+},
+{
+ "id": "spinehail",
+ "name": "Spinehail",
+ "category": "Quivers",
+ "baseType": "Penetrating Quiver",
+ "requiredLevel": "55",
+ "image": "icons/Spinehail.webp"
+},
+{
+ "id": "the-thaumic-draw",
+ "name": "The Thaumic Draw",
+ "category": "Quivers",
+ "baseType": "Volant Quiver",
+ "requiredLevel": "60",
+ "image": "icons/The Thaumic Draw.webp"
+},
+{
+ "id": "molten-tenet",
+ "name": "Molten Tenet",
+ "category": "Belts",
+ "baseType": "Plate Belt",
+ "requiredLevel": "24",
+ "image": "icons/Molten Tenet.webp"
+},
+{
+ "id": "solerai-s-radiance",
+ "name": "Solerai's Radiance",
+ "category": "Belts",
+ "baseType": "Plate Belt",
+ "requiredLevel": "45",
+ "image": "icons/Solerai's Radiance.webp"
+},
+{
+ "id": "siegebreaker",
+ "name": "Siegebreaker",
+ "category": "Belts",
+ "baseType": "Ornate Belt",
+ "requiredLevel": "50",
+ "image": "icons/Siegebreaker.webp"
+},
+{
+ "id": "belmund-s-bandolier",
+ "name": "Belmund's Bandolier",
+ "category": "Belts",
+ "baseType": "Loaded Belt",
+ "requiredLevel": "65",
+ "image": "icons/Belmund's Bandolier.webp"
+},
+{
+ "id": "pale-sovereign-s-demand",
+ "name": "Pale Sovereign's Demand",
+ "category": "Jewels",
+ "baseType": "Diamond",
+ "requiredLevel": "",
+ "image": "icons/Pale Sovereign's Demand.webp"
+},
+{
+ "id": "stalwart-ode",
+ "name": "Stalwart Ode",
+ "category": "Shields",
+ "baseType": "Laminate Buckler",
+ "requiredLevel": "45",
+ "image": "icons/Stalwart Ode.webp"
+},
+{
+ "id": "aegis-aurora",
+ "name": "Aegis Aurora",
+ "category": "Shields",
+ "baseType": "Deified Crest Shield",
+ "requiredLevel": "61",
+ "image": "icons/Aegis Aurora.webp"
+},
+{
+ "name": "Requiem",
+ "id": "requiem",
+ "category": "One Hand Swords",
+ "baseType": "",
+ "requiredLevel": "",
+ "image": "icons/Requiem.png"
+},
+{
+ "name": "Silver Wolves Heirloom",
+ "id": "silver-wolves-heirloom",
+ "category": "One Hand Swords",
+ "baseType": "",
+ "requiredLevel": "",
+ "image": "icons/Silver Wolves Heirloom.svg"
+},
+{
+ "name": "Graveturn Bell",
+ "id": "graveturn-bell",
+ "category": "Wands",
+ "baseType": "",
+ "requiredLevel": "",
+ "image": "icons/Graveturn Bell.png"
 }
 ];
-
