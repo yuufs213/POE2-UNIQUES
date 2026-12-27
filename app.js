@@ -39,7 +39,7 @@ function saveCollected() {
 
 function filteredItems() {
     const needle = searchTerm.trim().toLowerCase();
-    return items.filter((item) => {
+    return marketFilter(items.filter((item) => {
         // Clean IDs and Categories from data.js spacing issues
         const itemId = item.id.trim();
         const itemCat = item.category.trim();
@@ -56,7 +56,7 @@ function filteredItems() {
             (item.baseType && item.baseType.toLowerCase().includes(needle)) ||
             itemCat.toLowerCase().includes(needle);
         return categoryOk && statusOk && textOk;
-    });
+    }));
 }
 
 function renderCategories() {
@@ -76,6 +76,7 @@ function renderCategories() {
 }
 
 function renderSummary() {
+    marketSummary();
     const total = items.length;
     const owned = collected.size;
     const percent = total ? Math.round((owned / total) * 100) : 0;
@@ -90,6 +91,7 @@ function renderSummary() {
 
 function renderItems() {
     const visible = filteredItems();
+    byId('visibleInfo').textContent = visible.length + ' shown · Bulk actions apply to all matching items';
     itemGrid.innerHTML = "";
     if (!visible.length) {
         const empty = document.createElement("div");
@@ -126,7 +128,11 @@ function renderItems() {
         const meta = document.createElement("span");
         meta.className = "item-meta";
         meta.textContent = itemMeta(item);
-        copy.append(name, meta);
+        const quote = document.createElement('span');
+        quote.className = 'quote';
+        quote.textContent = priceText(item);
+        if (price(item) >= 5) card.classList.add('valuable');
+        copy.append(name, meta, quote);
         
         detailButton.append(thumb, copy);
         
@@ -167,6 +173,7 @@ function openItem(item) {
     dialogImage.alt = item.name;
     dialogName.textContent = item.name;
     dialogMeta.textContent = itemMeta(item);
+    byId('dialogPrice').textContent = priceText(item,true);
     updateDialogButton();
     itemDialog.showModal();
 }
@@ -237,7 +244,9 @@ document.querySelector("#markVisibleButton").addEventListener("click", () => {
 });
 
 document.querySelector("#clearVisibleButton").addEventListener("click", () => {
-    filteredItems().forEach((item) => collected.delete(item.id.trim()));
+    const owned = filteredItems().filter(item=>collected.has(item.id.trim()));
+    if (!owned.length || !confirm('Clear ' + owned.length + ' matching owned items?')) return;
+    owned.forEach((item) => collected.delete(item.id.trim()));
     saveCollected();
     render();
 });
@@ -260,3 +269,5 @@ if ("serviceWorker" in navigator && location.protocol !== "file:") {
 }
 
 render();
+
+startMarket();

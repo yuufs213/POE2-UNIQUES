@@ -1,9 +1,12 @@
-const CACHE_NAME = "poe2-unique-tracker-v2";
+const CACHE_NAME = "poe2-unique-tracker-v3";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./styles.css",
   "./app.js",
+  "./market.js",
+  "./scan.js",
+  "./match.js",
   "./data.js",
   "./manifest.webmanifest",
   "./icons/icon-192.png",
@@ -23,7 +26,8 @@ self.addEventListener("activate", (event) => {
 });
 
 self.addEventListener("fetch", (event) => {
-  if (event.request.method !== "GET") return;
+  if (event.request.method !== "GET" || !event.request.url.startsWith(self.registration.scope) ||
+      new URL(event.request.url).pathname.endsWith('/prices.json')) return;
   event.respondWith(
     caches.open(CACHE_NAME).then((cache) => cache.match(event.request)).then((cached) => {
       if (cached) return cached;

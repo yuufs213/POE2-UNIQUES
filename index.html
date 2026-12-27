@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="format-detection" content="telephone=no">
     <meta name="theme-color" content="#17100b">
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -22,7 +22,7 @@
                 <p class="eyebrow">Path of Exile 2</p>
                 <h1>Unique Tracker</h1>
             </div>
-            <!-- Optional: You can add a settings icon here if you want -->
+            <button id="openScan">Scan stash</button>
         </div>
 
         <!-- Summary Section -->
@@ -36,7 +36,16 @@
             </div>
         </div>
 
-        <!-- Controls Section -->
+        <section class="market">
+            <div class="market-line"><strong id="league">Market estimates</strong><a href="https://poe.ninja/poe2/economy" target="_blank" rel="noopener">poe.ninja ↗</a></div>
+            <div class="totals">
+                <div>Owned value<b id="ownedValue">—</b></div>
+                <div>Missing cost<b id="missingValue">—</b></div>
+                <div>5+ div<b id="highCount">—</b></div>
+            </div>
+            <div id="marketInfo">Loading prices…</div>
+            <small>Refreshes every 6 hours. Totals exclude unpriced items and ignore individual rolls.</small>
+        </section>
         <div class="controls">
             
             <!-- Search Box -->
@@ -52,7 +61,15 @@
                 <button class="segment" data-status="collected">Owned</button>
             </div>
 
-            <!-- Action Buttons -->
+            <div class="market-row">
+                <select id="priceFilter" aria-label="Price filter" disabled>
+                    <option value="all">All prices</option><option value="1">1+ div</option><option value="5">5+ div</option><option value="10">10+ div</option><option value="50">50+ div</option><option value="none">Unpriced</option>
+                </select>
+                <select id="sortPrice" aria-label="Sort by price" disabled>
+                    <option value="default">Catalog order</option><option value="high">Highest first</option><option value="low">Lowest first</option>
+                </select>
+            </div>
+            <small id="visibleInfo"></small>
             <div class="action-row">
                 <button id="markVisibleButton">Mark Visible</button>
                 <button id="clearVisibleButton">Clear Visible</button>
@@ -82,11 +99,25 @@
         <button id="dialogClose" class="dialog-close">×</button>
         <img id="dialogImage" src="" alt="">
         <h2 id="dialogName"></h2>
-        <p id="dialogMeta"></p>
+        <p id="dialogMeta"></p><p class="quote" id="dialogPrice"></p>
         <button id="dialogToggle">Mark Owned</button>
     </dialog>
 
+    <dialog id="scanDialog" aria-labelledby="scanTitle">
+        <button id="closeScan" aria-label="Close scan" class="dialog-close">×</button>
+        <h2 id="scanTitle">Scan stash</h2>
+        <p>Crop one category to the item grid. Use a clear screenshot with no tooltip. Images stay on this device.</p>
+        <select id="scanGroup" aria-label="Stash category"><option value="">Select a category</option></select>
+        <input id="scanFile" type="file" accept="image/png,image/jpeg,image/webp" aria-label="Screenshot">
+        <button disabled id="startScan">Find matching icons</button>
+        <canvas hidden id="preview"></canvas>
+        <p id="scanStatus" role="status"></p>
+        <div id="suggestions"></div>
+        <button disabled id="applyScan">Mark selected owned</button>
+    </dialog>
     <script src="data.js"></script>
+    <script src="market.js"></script>
     <script src="app.js"></script>
+    <script src="scan.js"></script>
 </body>
 </html>

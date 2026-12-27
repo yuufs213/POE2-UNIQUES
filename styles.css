@@ -349,3 +349,39 @@ dialog p {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+.market, select, #openScan, #scanDialog button {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #1e1712;
+  color: var(--text);
+}
+.market { margin-top: 10px; padding: 12px 14px; font-size: 13px; color: var(--muted); }
+.market-line, .totals { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+.market-line strong, #openScan, .market a {color:var(--gold)}
+.market a {white-space:nowrap}
+.totals {margin:12px 0}
+.totals b {display:block; margin-top:4px; color:var(--text); font-size:clamp(14px,4vw,18px)}
+.market small, #visibleInfo {display:block; color:var(--muted); font-size:12px; margin-top:3px}
+.market-row {display:grid;grid-template-columns:1fr 1fr;gap:8px;min-width:0}
+select, #openScan {padding:8px; font:inherit; min-height:44px; min-width:0}
+#openScan {font-size:14px; background:#382516}
+.quote {display:block;color:var(--muted);font-size:13px;margin-top:6px}
+.valuable .quote, #dialogPrice {color:#ffcf77;font-weight:bold}
+.item-card.valuable {border-color:#c88e36}
+button,select {cursor:pointer}
+:disabled {opacity:.55;cursor:default}
+#scanDialog {width:min(94vw,530px);max-height:90dvh;overflow:auto}
+#scanDialog :is(select,input[type=file],button:not(.dialog-close)) {width:100%;margin:6px 0}
+#scanFile {padding:8px 0}
+#preview {max-height:22vh;max-width:100%;margin:8px auto}
+#preview:not([hidden]) {display:block}
+#suggestions label {display:grid;grid-template-columns:24px 52px 52px 1fr;align-items:center;gap:8px;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+#suggestions :is(img,canvas) {width:52px;height:60px;object-fit:contain;margin:0;background:#100d09}
+#suggestions input {accent-color:var(--gold);height:20px}
+#scanDialog #applyScan {position:sticky;bottom:0;background:#583218}
+@media(max-width:420px) {
+  h1 {font-size:24px}
+  .item-button {grid-template-columns:1fr;justify-items:center;text-align:center}
+  .totals {font-size:12px}
+}
