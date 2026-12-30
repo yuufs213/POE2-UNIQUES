@@ -20,12 +20,25 @@ for (const group of ['Jewels','Weapons','Armours','Accessories','Charms','Flasks
   exalted ??= core.rates.exalted;
   rows.push(...lines.filter(row => Number.isFinite(row.primaryValue) && row.primaryValue > 0 && row.listingCount > 0));
 }
+// Prefer the current standard base over Runeforged or Runemastered variants.
+const standardBases = {
+  "death-s-harp": "Dualstring Bow",
+  "killjoy": "Buckled Wraps",
+  "beetlebite": "Threaded Shoes",
+  "hyrri-s-ire": "Adorned Coat",
+  "irongrasp": "Knight Armour",
+  "pragmatism": "Maji Platemail",
+  "silks-of-veneration": "Arcane Raiment",
+  "vis-mortis": "Scholar's Raiment",
+  "zerphi-s-serape": "Reckoner Jacket",
+  "alpha-s-howl": "Plumed Cap"
+};
 const prices = {};
 const key = s => s.toLowerCase().replaceAll('’', "'").trim();
 for (const item of items) {
   const matches = rows.filter(r => key(r.name) === key(item.name));
-  const exact = matches.filter(r => key(r.baseType || '') === key(item.baseType));
-  const candidates = exact.length ? exact : (item.name === 'Grand Spectrum' || new Set(matches.map(r => r.baseType)).size > 1 ? [] : matches);
+  const exact = matches.filter(r => key(r.baseType || '') === key(standardBases[item.id] ?? item.baseType));
+  const candidates = exact.length ? exact : (standardBases[item.id] || item.name === 'Grand Spectrum' || new Set(matches.map(r => r.baseType)).size > 1 ? [] : matches);
   const best = candidates.sort((a,b) => Number(!!a.corrupted) - Number(!!b.corrupted) || b.listingCount - a.listingCount)[0];
   if (best) prices[item.id] = best.primaryValue;
 }
